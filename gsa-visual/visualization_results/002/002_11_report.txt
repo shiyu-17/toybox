@@ -1,0 +1,18 @@
+单图像语义检测和分割报告
+========================================
+
+输入图像: /home/liusy/toybox/002_11.png
+输出目录: visualization_results/002
+使用设备: cuda:0
+边界框阈值: 0.25
+文本阈值: 0.2
+
+文本提示:
+1. black gamepad . white telephone
+2. book . stack of papers . envelope
+3. cereal box . red device . box with santa
+4. computer keyboard . business card
+5. electronics . office supplies . food
+6. clutter on the white table
+
+处理完成时间: NVIDIA RTX A6000

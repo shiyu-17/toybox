@@ -1,0 +1,18 @@
+单图像语义检测和分割报告
+========================================
+
+输入图像: /home/liusy/toybox/003_00001.png
+输出目录: outdoor_specific_prompts
+使用设备: cuda:0
+边界框阈值: 0.25
+文本阈值: 0.2
+
+文本提示:
+1. corner building . brick wall . shop window
+2. person walking . dog sitting
+3. cobblestone street . lamppost . sign
+4. tea shop . donut shop
+5. tables and chairs on sidewalk
+6. clothes and mannequins in window
+
+处理完成时间: NVIDIA RTX A6000

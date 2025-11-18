@@ -1,0 +1,18 @@
+单图像语义检测和分割报告
+========================================
+
+输入图像: /home/liusy/toybox/42446540_201470.345.png
+输出目录: visualization_results/003
+使用设备: cuda:0
+边界框阈值: 0.25
+文本阈值: 0.2
+
+文本提示:
+1. television displaying fire . remote control
+2. wooden tv stand . yellow flower
+3. dining table . dining chair
+4. white refrigerator . kitchen area
+5. electronics . furniture . plant
+6. objects on the tv stand
+
+处理完成时间: NVIDIA RTX A6000

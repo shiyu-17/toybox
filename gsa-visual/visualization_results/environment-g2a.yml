@@ -1,0 +1,43 @@
+name: g2a
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  # PyTorch with CUDA 11.8 (若无NVIDIA GPU，可改用 cpu 版本见下说明)
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  # 常用科学计算基础
+  - numpy
+  - tqdm
+  - matplotlib
+  - setuptools
+  - typing_extensions
+  - cython
+  - pybind11
+  - scikit-image
+  - pip:
+      # 使用无GUI的OpenCV，避免X/Qt依赖
+      - opencv-python-headless
+      # GroundingDINO/SAM推理常见依赖
+      - timm
+      - transformers
+      - pillow
+      - pycocotools
+      - shapely
+      - onnxruntime-gpu; platform_system == "Linux"
+      # 保险：某些发行版上需要
+      - addict
+      - yacs
+      - scipy
+      - requests
+      - tqdm
+      - pandas
+      - einops
+      - typing-extensions
+      - urllib3<2  # 避免旧版依赖对urllib3的版本冲突
+

@@ -1,0 +1,16 @@
+单图像语义检测和分割报告
+========================================
+
+输入图像: /home/liusy/toybox/003_00001.png
+输出目录: .
+使用设备: cuda:0
+边界框阈值: 0.25
+文本阈值: 0.2
+
+文本提示:
+1. walls . furniture . fixtures
+2. indoor scene . objects
+3. structures . objects . landmarks
+4. architectural features . structural elements
+
+处理完成时间: NVIDIA RTX A6000
